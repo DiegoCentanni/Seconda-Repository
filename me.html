@@ -1,17 +1,38 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
   <meta charset="UTF-8">
+  <title>Esercizi Canvas</title>
   <script src="script.js"></script>
-  <link rel="stylesheet" type="text/css" href="styles.css">
+  <style>
+    
+  </style>
+  <script>
+    let statoDom = false;
+
+    function cambiaTesto() {
+      const testo = document.getElementById("testoDom");
+      statoDom = !statoDom;
+      testo.textContent = statoDom ? "Ciaone" : "Prontone";
+    }
+  </script>
 </head>
-
 <body>
- 
-  <canvas id="myCanvas" width="200" height="200">
-  </canvas>
-   <button id ="Bottone">Bottone 1</button>
-
+<h2>Esercizi Canvas</h2>
+<button onclick="figura1()">Figura 1</button>
+<button onclick="figura2()">Figura 2</button>
+<button onclick="figura3()">Figura 3</button>
+<button onclick="figuraX()">Figura 4</button>
+<button onclick="figura6()">Figura 5</button>
+<button onclick="figura7()">Figura 6</button>
+<br>
+<canvas id="myCanvas" width="200" height="200"></canvas>
+<hr>
+<div id="domBox">
+  <h3 id="testoDom">Ciaone</h3>
+  <a href="#" onclick="cambiaTesto()">Clicca qui per cambiare testo</a>
+  <br><br>
+  <a href="ciaone.html">Vai a Ciaone</a>
+</div>
 </body>
 </html>
-
